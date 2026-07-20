@@ -94,6 +94,7 @@ export default function Page() {
             <option>Remote Virtual Assistant</option>
             <option>Remote Customer Service Representative</option>
             <option>Remote Data Entry Specialist</option>
+            <option>Remote HR Assitant</option>
             <option>Farm Worker</option>
             <option>Warehouse</option>
             <option>Office Assistant</option>
